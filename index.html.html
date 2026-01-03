@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Die Krypto Knacker - Bitcoin und Blockchain kindgerecht erklärt. Das ultimative Finanzbuch für Kinder ab 9 Jahren.">
+    <title>Die Krypto Knacker - Bitcoin & Blockchain für Kinder | Jetzt kaufen</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .hero .subtitle {
+            font-size: 1.4em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .hero-image {
+            max-width: 400px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .trust-badge {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+        
+        /* CTA Button */
+        .cta-button {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.4em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255,107,53,0.4);
+            margin: 10px;
+        }
+        
+        .cta-button:hover {
+            background: #e85a2a;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255,107,53,0.6);
+        }
+        
+        .cta-button.secondary {
+            background: #4ecdc4;
+        }
+        
+        .cta-button.secondary:hover {
+            background: #3db8af;
+        }
+        
+        /* Sections */
+        section {
+            padding: 80px 20px;
+            background: white;
+            margin: 40px 0;
+            border-radius: 15px;
+        }
+        
+        section:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        h2 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #667eea;
+        }
+        
+        h3 {
+            font-size: 1.8em;
+            margin: 30px 0 15px;
+            color: #764ba2;
+        }
+        
+        /* Problem-Solution Section */
+        .problem-solution {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 60px 40px;
+            border-radius: 15px;
+        }
+        
+        .problem-box, .solution-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        /* Characters Section */
+        .characters {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .character-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .character-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .character-card.chain-girl {
+            border-top: 5px solid #667eea;
+        }
+        
+        .character-card.leo-ledger {
+            border-top: 5px solid #ff6b35;
+        }
+        
+        .character-card.token-tom {
+            border-top: 5px solid #4ecdc4;
+        }
+        
+        .character-icon {
+            font-size: 4em;
+            margin-bottom: 15px;
+        }
+        
+        .character-image {
+            width: 200px;
+            height: 200px;
+            margin: 20px auto;
+            background: #f0f0f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .character-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        
+        /* Benefits List */
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .benefit-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        
+        .benefit-icon {
+            font-size: 2em;
+            flex-shrink: 0;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        .stars {
+            color: #ffd700;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .placeholder-note {
+            background: #fff3cd;
+            border: 2px dashed #ffc107;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            color: #856404;
+            margin: 20px 0;
+        }
+        
+        /* Book Details */
+        .book-details {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .detail-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .detail-label {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        /* FAQ */
+        .faq-item {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .faq-answer {
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        /* Author Section */
+        .author-section {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-top: 40px;
+        }
+        
+        .author-image {
+            width: 100%;
+            border-radius: 15px;
+            background: #f0f0f0;
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-quote {
+            background: #f8f9fa;
+            padding: 25px;
+            border-left: 5px solid #ff6b35;
+            margin: 20px 0;
+            font-style: italic;
+            color: #555;
+        }
+        
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+            border-radius: 15px;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 60px;
+        }
+        
+        footer a {
+            color: #4ecdc4;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.1em;
+            }
+            
+            .author-section {
+                grid-template-columns: 1fr;
+            }
+            
+            h2 {
+                font-size: 2em;
+            }
+            
+            .cta-button {
+                font-size: 1.1em;
+                padding: 15px 30px;
+            }
+        }
+        
+        /* Image Placeholder Styling */
+        .image-placeholder {
+            background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+            border: 3px dashed #999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+            color: #666;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <div class="container">
+            <h1>🚀 Mach dein Kind fit für die digitale Zukunft!</h1>
+            <p class="subtitle">Bitcoin, Blockchain & NFTs kindgerecht erklärt – spielerisch, spannend, unvergesslich</p>
+            
+            <div class="hero-image">
+                <!-- BILD-PLATZHALTER 1: BUCHCOVER -->
+                <!-- ANLEITUNG: Ersetzen Sie die nächste Zeile mit: <img src="bilder/buchcover.jpg" alt="Die Krypto Knacker Buchcover"> -->
+                <div class="image-placeholder" style="height: 400px;">
+                    📚 BUCHCOVER HIER EINFÜGEN<br>
+                    (400x600px empfohlen)
+                </div>
+            </div>
+            
+            <a href="https://www.digitalergoldrausch.com/webshop" class="cta-button">JETZT BUCH BESTELLEN 🎁</a>
+            
+            <div class="trust-badges">
+                <div class="trust-badge">✓ Für Kinder ab 9 Jahren</div>
+                <div class="trust-badge">✓ Von Finanzexperte Patrik Spiess</div>
+                <div class="trust-badge">✓ 154 Seiten voller Abenteuer</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROBLEM-SOLUTION SECTION -->
+    <section>
+        <div class="container">
+            <div class="problem-solution">
+                <h2>❓ Kennen Sie diese Herausforderung?</h2>
+                
+                <div class="problem-box">
+                    <h3>Das Problem:</h3>
+                    <p><strong>"Wie erkläre ich meinem Kind Bitcoin und digitale Währungen?"</strong></p>
+                    <p>Viele Eltern fühlen sich überfordert, wenn es um Kryptowährungen geht. Die Themen sind komplex, technisch und schwer greifbar. In Schulen wird Finanzbildung kaum vermittelt – und das Thema digitales Geld kommt gar nicht vor.</p>
+                    <p>Gleichzeitig wächst Ihr Kind in einer Welt auf, in der digitale Zahlungen, Online-Banking und Kryptowährungen längst Alltag sind. Ohne Grundwissen sind Kinder hilflos gegenüber der digitalen Finanzwelt.</p>
+                </div>
+                
+                <div class="solution-box">
+                    <h3>Die Lösung:</h3>
+                    <p><strong>Die Krypto Knacker macht komplexe Finanzthemen zum Abenteuer!</strong></p>
+                    <p>Dieses Buch schließt die Lücke in der Finanzbildung. Statt trockenem Fachchinesisch gibt es spannende Geschichten, sympathische Charaktere und greifbare Vergleiche. Kinder lernen spielerisch, wie Bitcoin funktioniert, was eine Blockchain ist und wie sie sicher mit digitalem Geld umgehen.</p>
+                    <p><strong>Das Beste:</strong> Sie können gemeinsam mit Ihrem Kind lernen und die digitale Zukunft verstehen!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHARACTERS SECTION -->
+    <section>
+        <div class="container">
+            <h2>🦸 Triff die Krypto-Helden</h2>
+            <p style="text-align: center; font-size: 1.2em; margin-bottom: 40px;">
+                Mit diesen drei Superhelden wird das Lernen zum unvergesslichen Abenteuer!
+            </p>
+            
+            <div class="characters">
+                <div class="character-card chain-girl">
+                    <div class="character-icon">⚡👧</div>
+                    
+                    <!-- BILD-PLATZHALTER 2: CHAIN-GIRL -->
+                    <!-- ANLEITUNG: Ersetzen Sie die nächsten 3 Zeilen mit: <div class="character-image"><img src="bilder/chain-girl.jpg" alt="Chain-Girl"></div> -->
+                    <div class="character-image">
+                        <div class="image-placeholder" style="width: 100%; height: 100%; border-radius: 50%;">Chain-Girl<br>Bild</div>
+                    </div>
+                    
+                    <h3>Chain-Girl</h3>
+                    <p><strong>Die mutige Entdeckerin der Blockchain</strong></p>
+                    <p>Sie verbindet die Blöcke und sorgt dafür, dass keine Transaktion verloren geht. Chain-Girl erklärt Kindern, warum die Kette so sicher ist und wie dezentrale Netzwerke funktionieren.</p>
+                </div>
+                
+                <div class="character-card leo-ledger">
+                    <div class="character-icon">🦁📒</div>
+                    
+                    <!-- BILD-PLATZHALTER 3: LEO-LEDGER -->
+                    <!-- ANLEITUNG: Ersetzen Sie die nächsten 3 Zeilen mit: <div class="character-image"><img src="bilder/leo-ledger.jpg" alt="Leo-Ledger"></div> -->
+                    <div class="character-image">
+                        <div class="image-placeholder" style="width: 100%; height: 100%; border-radius: 50%;">Leo-Ledger<br>Bild</div>
+                    </div>
+                    
+                    <h3>Leo-Ledger</h3>
+                    <p><strong>Der weise Buchhalter-Löwe</strong></p>
+                    <p>Er behält den Überblick über alle Zahlen und erklärt das Distributed Ledger Prinzip so, dass es jeder versteht. Leo zeigt, wie Bitcoin für Kinder verständlich wird.</p>
+                </div>
+                
+                <div class="character-card token-tom">
+                    <div class="character-icon">🤖🪙</div>
+                    
+                    <!-- BILD-PLATZHALTER 4: TOKEN-TOM -->
+                    <!-- ANLEITUNG: Ersetzen Sie die nächsten 3 Zeilen mit: <div class="character-image"><img src="bilder/token-tom.jpg" alt="Token-Tom"></div> -->
+                    <div class="character-image">
+                        <div class="image-placeholder" style="width: 100%; height: 100%; border-radius: 50%;">Token-Tom<br>Bild</div>
+                    </div>
+                    
+                    <h3>Token-Tom</h3>
+                    <p><strong>Der flinke Roboter</strong></p>
+                    <p>Der alles über Token und Coins weiß. Er zeigt den Kindern den Unterschied zwischen Bitcoin, Altcoins und digitalen Sammelobjekten (NFTs). Token-Tom macht Kryptowährungen zum echten Erlebnis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHAT KIDS LEARN SECTION -->
+    <section>
+        <div class="container">
+            <h2>🎓 Was Ihr Kind lernt</h2>
+            
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <div class="benefit-icon">💰</div>
+                    <div>
+                        <strong>Finanzkompetenz entwickeln</strong><br>
+                        Ihr Kind versteht, was Geld ist, warum es einen Wert hat und wie digitale Währungen funktionieren. Der Unterschied zwischen Sparen und Investieren wird klar.
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">🔒</div>
+                    <div>
+                        <strong>Digitale Sicherheit verstehen</strong><br>
+                        Private Keys, sichere Passwörter, Schutz vor Betrug: Ihr Kind lernt, wie man sich sicher im Internet bewegt und digitale Werte schützt.
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">🧠</div>
+                    <div>
+                        <strong>Kritisches Denken fördern</strong><br>
+                        Nicht alles glauben, was online steht! Das Buch lehrt Medienkompetenz und wie man Betrugsversuche (Scams) erkennt.
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">⚙️</div>
+                    <div>
+                        <strong>Technologie verstehen</strong><br>
+                        Wie funktioniert eine Blockchain ohne Bank? Was ist Mining? Wie kommunizieren Computer direkt miteinander? Technologie wird greifbar.
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌐</div>
+                    <div>
+                        <strong>Zukunft mitgestalten</strong><br>
+                        Smart Contracts, NFTs, dezentrale Netzwerke: Ihr Kind lernt die Technologien kennen, die unsere Zukunft prägen werden.
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">👨‍👩‍👧</div>
+                    <div>
+                        <strong>Gemeinsam lernen</strong><br>
+                        Perfekt für Eltern-Kind-Lesezeit! Viele Erwachsene lernen beim gemeinsamen Lesen selbst die Grundlagen von Kryptowährungen.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION 2 -->
+    <section style="background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white;">📖 Mehr als nur ein Buch – ein Mitmach-Abenteuer!</h2>
+            <p style="font-size: 1.3em; margin: 20px 0;">
+                ✓ Spannende Quiz-Fragen nach jedem Kapitel<br>
+                ✓ Praktische Checklisten für Sicherheit im Internet<br>
+                ✓ Kreative Bastelprojekte (z.B. Papier-Blockchain)<br>
+                ✓ Rätsel und Aufgaben zum Mitmachen
+            </p>
+            <a href="https://www.digitalergoldrausch.com/webshop" class="cta-button">JETZT BESTELLEN & LOSLEGEN 🚀</a>
+        </div>
+    </section>
+
+    <!-- READING SAMPLE -->
+    <section>
+        <div class="container">
+            <h2>📚 Leseprobe: Wie entsteht ein Bitcoin?</h2>
+            <p style="text-align: center; font-style: italic; color: #666; margin-bottom: 30px;">Auszug aus Kapitel 3:</p>
+            
+            <div style="background: #f8f9fa; padding: 40px; border-radius: 15px; border-left: 5px solid #ff6b35; font-size: 1.1em; line-height: 1.8;">
+                <p><em>"Stell dir vor"</em>, sagte Leo-Ledger und rückte seine Brille zurecht, <em>"du hast eine riesige Kiste voller Zahlenschlösser. Um einen Bitcoin zu bekommen, musst du den passenden Zahlencode für eines dieser Schlösser finden. Aber das ist gar nicht so einfach! Millionen von Computern auf der ganzen Welt suchen gleichzeitig nach diesem Code. Das nennt man Mining – also Schürfen, fast so wie nach Gold zu graben, nur eben digital."</em></p>
+                
+                <p style="margin-top: 20px;">Chain-Girl nickte eifrig: <em>"Und wer den Code zuerst findet, darf den neuen Block an meine Kette hängen und bekommt zur Belohnung Bitcoins!"</em></p>
+            </div>
+            
+            <p style="text-align: center; margin-top: 30px; font-size: 1.1em;">
+                <strong>So macht Lernen Spaß!</strong> Komplexe Themen werden durch Geschichten und Dialoge lebendig.
+            </p>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF / TESTIMONIALS -->
+    <section>
+        <div class="container">
+            <h2>⭐ Das sagen begeisterte Eltern</h2>
+            
+            <div class="placeholder-note">
+                <strong>📝 PLATZHALTER FÜR TESTIMONIALS</strong><br>
+                Fügen Sie hier echte Kundenbewertungen ein! Bitten Sie Käufer um Feedback oder kopieren Sie Amazon-Rezensionen.
+            </div>
+            
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Endlich ein Buch, das Kryptowährungen so erklärt, dass mein 10-jähriger Sohn es versteht! Wir haben es zusammen gelesen und beide viel gelernt. Die Charaktere sind toll und die interaktiven Elemente machen richtig Spaß."
+                    </p>
+                    <p class="testimonial-author">- [KUNDE 1 NAME], [ORT]</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Als Lehrerin habe ich das Buch für unsere Schulbibliothek gekauft. Die Kinder lieben die Geschichten und lernen nebenbei wichtige Finanzthemen. Sehr empfehlenswert für MINT-Förderung!"
+                    </p>
+                    <p class="testimonial-author">- [KUNDE 2 NAME], [ORT]</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Ich selbst hatte keine Ahnung von Bitcoin und Blockchain. Dank diesem Buch kann ich jetzt mit meinen Kindern darüber sprechen und sie für die digitale Zukunft vorbereiten. Großartig!"
+                    </p>
+                    <p class="testimonial-author">- [KUNDE 3 NAME], [ORT]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOK DETAILS -->
+    <section>
+        <div class="container">
+            <h2>📖 Buch-Details</h2>
+            
+            <div class="book-details">
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <div class="detail-label">📚 Titel</div>
+                        <div>Die Krypto Knacker – Eine Reise zu Bitcoin & Co.</div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="detail-label">✍️ Autor</div>
+                        <div>Patrik Spiess</div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="detail-label">📄 Seitenzahl</div>
+                        <div>154 Seiten</div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="detail-label">🔢 ISBN</div>
+                        <div>978-3-7693-2553-9</div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="detail-label">📚 Format</div>
+                        <div>Softcover & eBook</div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="detail-label">🎯 Altersgruppe</div>
+                        <div>9-15 Jahre</div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="detail-label">🏫 Schulklassen</div>
+                        <div>5.-8. Stufe</div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="detail-label">🌍 Sprache</div>
+                        <div>Deutsch</div>
+                    </div>
+                </div>
+                
+                <h3 style="text-align: center; margin-top: 40px;">✨ Perfekt geeignet für:</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                    <div style="background: white; padding: 15px; border-radius: 10px; text-align: center;">🎁 Geschenke zu Geburtstag oder Weihnachten</div>
+                    <div style="background: white; padding: 15px; border-radius: 10px; text-align: center;">🏫 Schulbibliotheken & Klassenlektüre</div>
+                    <div style="background: white; padding: 15px; border-radius: 10px; text-align: center;">🏠 Homeschooling & Projektwochen</div>
+                    <div style="background: white; padding: 15px; border-radius: 10px; text-align: center;">👨‍👩‍👧 Eltern-Kind-Lesezeit</div>
+                    <div style="background: white; padding: 15px; border-radius: 10px; text-align: center;">🔬 MINT-Förderung</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTHOR SECTION -->
+    <section>
+        <div class="container">
+            <h2>👨‍💼 Über den Autor: Patrik Spiess</h2>
+            
+            <div class="author-section">
+                <div class="author-image">
+                    <!-- BILD-PLATZHALTER 5: AUTOR-FOTO -->
+                    <!-- ANLEITUNG: Ersetzen Sie die nächste Zeile mit: <img src="bilder/patrik-spiess.jpg" alt="Patrik Spiess"> -->
+                    <div class="image-placeholder" style="width: 100%; height: 100%;">
+                        Autor-Foto<br>
+                        (300x300px)
+                    </div>
+                </div>
+                
+                <div>
+                    <p style="font-size: 1.2em; line-height: 1.8;">
+                        <strong>Patrik Spiess ist ein Experte für digitale Finanzen und engagierter Vater.</strong>
+                    </p>
+                    
+                    <p style="margin-top: 20px; line-height: 1.8;">
+                        Seit über <strong>30 Jahren in der Finanzbranche tätig</strong>, verwaltet er als Chief Investment Officer aktuell <strong>12 Kryptoanlagefonds im Fürstentum Liechtenstein</strong> für institutionelle Kunden.
+                    </p>
+                    
+                    <p style="margin-top: 20px; line-height: 1.8;">
+                        Seine Mission: Die komplexe Welt der Kryptowährungen so einfach zu erklären, dass sie jeder versteht – besonders Kinder. Mit "Die Krypto Knacker" verbindet er fundiertes Fachwissen mit pädagogischen Ansätzen, um die nächste Generation auf die digitale Ökonomie vorzubereiten.
+                    </p>
+                    
+                    <div class="author-quote">
+                        <strong>💬 "Ich wollte ein Buch schreiben, das ich meinem eigenen Kind geben würde. Keine Hypes, keine Spekulation – sondern echtes Verständnis für die Technologie, die unsere Zukunft prägen wird. Kinder sollen lernen, verantwortlich mit digitalem Geld umzugehen."</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section>
+        <div class="container">
+            <h2>❓ Häufig gestellte Fragen</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">Für welches Alter ist "Die Krypto Knacker" geeignet?</div>
+                <div class="faq-answer">
+                    Das Buch ist ideal für Kinder ab <strong>9 Jahren</strong> konzipiert. Die Sprache ist kindgerecht, und komplexe Themen werden durch bunte Illustrationen und sympathische Charaktere verständlich gemacht. Auch Jugendliche bis 14 Jahre profitieren vom strukturierten Aufbau.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Ist das Buch auch für Erwachsene geeignet?</div>
+                <div class="faq-answer">
+                    Absolut! Viele Eltern und Großeltern lesen das Buch gemeinsam mit ihren Kindern und lernen dabei selbst die Grundlagen von Bitcoin und Co. Es ist der perfekte Einstieg ohne technisches Vorwissen und eignet sich hervorragend für gemeinsame Familienzeit.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Braucht mein Kind Vorkenntnisse über Computer oder Finanzen?</div>
+                <div class="faq-answer">
+                    Nein, überhaupt nicht. Das Buch fängt ganz vorne an und erklärt jeden Begriff schrittweise. Es ist keine Erfahrung mit Computern oder Finanzen notwendig. Selbst Grundschulkinder verstehen die einfachen Erklärungen.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Was lernen Kinder konkret über Kryptowährungen?</div>
+                <div class="faq-answer">
+                    Kinder lernen die <strong>Grundlagen von Bitcoin</strong>, wie die Blockchain funktioniert, was Wallets sind, wie Mining funktioniert und was NFTs (Non-Fungible Tokens) sind. Zudem wird der sichere Umgang mit digitalen Finanzen und Internet-Sicherheit vermittelt.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Werden bestimmte Kryptowährungen zum Kauf empfohlen?</div>
+                <div class="faq-answer">
+                    <strong>Nein, definitiv nicht.</strong> Das Buch ist ein Bildungsbuch, kein Investment-Ratgeber. Es warnt auch vor Risiken und betont die Wichtigkeit von Recherche (DYOR - Do Your Own Research). Der Fokus liegt auf Verständnis, nicht auf Spekulation.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Gibt es wirklich interaktive Elemente im Buch?</div>
+                <div class="faq-answer">
+                    Ja! Das Buch enthält <strong>Quizfragen, Rätsel, Checklisten und praktische Aufgaben</strong>, die Kinder selbst bearbeiten können. So wird das Lernen zum Abenteuer und das Wissen bleibt besser im Gedächtnis. Es ist mehr als nur ein Lesebuch – es ist ein Mitmachbuch!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <div class="final-cta">
+        <div class="container">
+            <h2 style="color: white; font-size: 3em;">🚀 Jetzt bestellen – Mach dein Kind fit für die Zukunft!</h2>
+            
+            <p style="font-size: 1.3em; margin: 30px 0; line-height: 1.8;">
+                Die Welt wird immer digitaler. Kinder, die heute die Grundlagen verstehen, sind besser auf die Zukunft vorbereitet. Sie lernen nicht nur, wie Technologie funktioniert, sondern auch wichtige Werte wie <strong>Sicherheit, Verantwortung und kritisches Denken</strong> im Umgang mit Geld.
+            </p>
+            
+            <div style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; margin: 40px 0;">
+                <h3 style="color: white;">✨ Warum jetzt handeln?</h3>
+                <ul style="text-align: left; display: inline-block; font-size: 1.2em; line-height: 2;">
+                    <li>✓ Frühe Finanzbildung prägt das spätere Geldverhalten</li>
+                    <li>✓ Digitale Kompetenz wird immer wichtiger</li>
+                    <li>✓ Gemeinsame Lesezeit stärkt die Eltern-Kind-Beziehung</li>
+                    <li>✓ Zukunftstechnologien kindgerecht erklärt</li>
+                    <li>✓ Sicherheitsbewusstsein für die digitale Welt</li>
+                </ul>
+            </div>
+            
+            <h3 style="color: white; font-size: 2em; margin-top: 40px;">📚 Wo möchten Sie bestellen?</h3>
+            
+            <div class="cta-buttons">
+                <a href="https://www.digitalergoldrausch.com/webshop" class="cta-button">
+                    🛒 IM WEBSHOP KAUFEN
+                </a>
+                
+                <a href="https://www.amazon.de/Die-Krypto-Knacker-Reise-Bitcoin/dp/3769325532" class="cta-button secondary">
+                    📦 BEI AMAZON BESTELLEN
+                </a>
+                
+                <a href="https://www.exlibris.ch/de/buecher-buch/deutschsprachige-buecher/patrik-spiess/die-krypto-knacker/id/9783769325539/" class="cta-button secondary">
+                    🏪 IN BUCHHANDLUNG FINDEN
+                </a>
+            </div>
+            
+            <p style="margin-top: 40px; font-size: 1.1em;">
+                📖 ISBN: 978-3-7693-2553-9 | 154 Seiten | Softcover & eBook verfügbar | Für Kinder ab 9 Jahren
+            </p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p style="font-size: 1.2em; margin-bottom: 20px;"><strong>DIGITALER GOLDRAUSCH</strong></p>
+            <p>Finanzbildung für Kinder & Erwachsene</p>
+            
+            <div style="margin: 30px 0;">
+                <a href="https://www.digitalergoldrausch.com">Startseite</a>
+                <a href="https://www.digitalergoldrausch.com/der-autor">Der Autor</a>
+                <a href="https://www.digitalergoldrausch.com/blog">Blog</a>
+                <a href="https://www.digitalergoldrausch.com/kontakt">Kontakt</a>
+            </div>
+            
+            <div style="margin: 20px 0; font-size: 0.9em; color: #999;">
+                <a href="https://www.digitalergoldrausch.com/impressum" style="color: #999;">Impressum</a> | 
+                <a href="https://www.digitalergoldrausch.com/datenschutz" style="color: #999;">Datenschutz</a>
+            </div>
+            
+            <p style="margin-top: 30px; color: #999;">© 2026 Digitaler Goldrausch. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
